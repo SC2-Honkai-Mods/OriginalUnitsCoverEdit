@@ -1,0 +1,3 @@
+﻿DocInfo/DescLong=以三渲二方式重做了原版部分单位。
+DocInfo/DescShort=0
+DocInfo/Name=风格化原版单位包
